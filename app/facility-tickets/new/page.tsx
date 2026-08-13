@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { FormEvent, useState } from "react";
 import Sidebar from "../../components/Sidebar";
-import { supabase } from "@/lib/supabase";
+import { supabase } from "@/lib/supabase/client";
 
 export default function NewFacilityTicketPage() {
   const [submitted, setSubmitted] = useState(false);

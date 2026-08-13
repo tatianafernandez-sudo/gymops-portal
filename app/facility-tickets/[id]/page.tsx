@@ -24,7 +24,7 @@ import {
   getNextStatus,
 } from "../../components/facility-tickets/utils";
 
-import { supabase } from "@/lib/supabase";
+import { supabase } from "@/lib/supabase/client";
 
 type MessageType = "success" | "error";
 
