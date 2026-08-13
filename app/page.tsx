@@ -1,4 +1,5 @@
 import Sidebar from "./components/Sidebar";
+import SignOutButton from "./components/SignOutButton";
 
 const executiveMetrics = [
   {
@@ -200,6 +201,8 @@ export default function Home() {
                 >
                   New Facility Ticket
                 </button>
+
+                <SignOutButton />
               </div>
             </div>
           </header>
@@ -261,6 +264,7 @@ export default function Home() {
             <section className="mt-8">
               <div className="mb-5">
                 <h3 className="text-xl font-bold">Daily Operating Metrics</h3>
+
                 <p className="mt-1 text-sm text-slate-500">
                   Your six primary areas of operational oversight
                 </p>
@@ -306,6 +310,7 @@ export default function Home() {
               <div className="mb-5 flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
                 <div>
                   <h3 className="text-xl font-bold">Club Performance</h3>
+
                   <p className="mt-1 text-sm text-slate-500">
                     Operating health for all three locations
                   </p>
@@ -381,7 +386,10 @@ export default function Home() {
                       </div>
 
                       <div>
-                        <p className="text-slate-500">Inventory variances</p>
+                        <p className="text-slate-500">
+                          Inventory variances
+                        </p>
+
                         <p className="mt-1 font-bold">
                           {location.inventory}
                         </p>
@@ -402,7 +410,10 @@ export default function Home() {
             <section className="mt-8 rounded-2xl border border-slate-200 bg-white shadow-sm">
               <div className="flex flex-col justify-between gap-3 border-b border-slate-200 p-6 sm:flex-row sm:items-center">
                 <div>
-                  <h3 className="text-xl font-bold">Priority Action Items</h3>
+                  <h3 className="text-xl font-bold">
+                    Priority Action Items
+                  </h3>
+
                   <p className="mt-1 text-sm text-slate-500">
                     Issues requiring manager or executive follow-up
                   </p>
